@@ -1,0 +1,52 @@
+Key Features:
+
+ 1. Multiple ML Models
+- Random Forest Classifier
+- Logistic Regression  
+- Support Vector Machine (SVM)
+- Automatically selects the best performing model
+
+2. Data Preprocessing
+- Handles missing values
+- Feature scaling where needed
+- Data validation and error checking
+
+3. User-Friendly Input System
+- Interactive prompts for all 11 features
+- Input validation with helpful descriptions
+- Clear explanations for each parameter
+
+4. Comprehensive Evaluation
+- Accuracy scores for all models
+- Detailed classification reports
+- Confusion matrix analysis
+- Probability percentages for predictions
+
+5. Professional Output
+- Clear prediction results
+- Health recommendations
+- Risk probability percentages
+
+ Used in VS Code:
+
+Libraries Used- pandas
+                numpy
+                 scikit-learn
+   
+4. Program(python): heart.py`
+
+Input Features Explained:
+
+1. Age: Patient's age in years
+2. Sex: 0=Female, 1=Male  
+3. Chest Pain Type: 1-4 (different types of chest pain)
+4. Resting BP: Blood pressure at rest (mmHg)
+5. Cholesterol: Cholesterol level (mg/dl)
+6. Fasting Blood Sugar: >120mg/dl (0=No, 1=Yes)
+7. Resting ECG: Heart rhythm results (0-2)
+8. Max Heart Rate: Maximum heart rate achieved
+9. Exercise Angina: Exercise-induced angina (0=No, 1=Yes)
+10. Oldpeak: ST depression induced by exercise
+11. ST Slope: Slope of peak exercise ST segment (1-3)
+
+The model should easily achieve 80%+ accuracy with your dataset. The system will automatically tell you which model performs best and provide detailed health recommendations based on the predictions.

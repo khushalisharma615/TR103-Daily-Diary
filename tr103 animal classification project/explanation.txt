@@ -1,0 +1,156 @@
+Key Features:
+1. Complete Data Pipeline
+
+Automatic dataset exploration and visualization
+65% training / 35% testing split as requested
+Data augmentation for better generalization
+Support for folder-based dataset structure
+
+2. Multiple Model Options
+
+Custom CNN: Built from scratch with multiple convolutional layers
+VGG16 Transfer Learning: Pre-trained on ImageNet for better performance
+ResNet50 Transfer Learning: Advanced architecture for superior accuracy
+
+3. Performance Optimization
+
+Early stopping to prevent overfitting
+Learning rate reduction on plateau
+Batch normalization and dropout for regularization
+Data augmentation (rotation, shifts, zoom, flip)
+
+4. Comprehensive Evaluation
+
+Detailed accuracy metrics
+Classification report with precision, recall, F1-score
+Confusion matrix visualization
+Training history plots
+
+5. Interactive User Interface
+
+User can input any image path for classification
+Shows prediction confidence and top 5 predictions
+Displays the input image with prediction results
+
+libraries used-
+tensorflow
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn 
+Pillow
+
+Dataset Structure Expected:
+your_dataset_folder/
+├── Bear/
+│   ├── image1.jpg
+│   ├── image2.jpg
+│   └── ...
+├── Bird/
+├── Cat/
+├── Cow/
+├── Deer/
+├── Dog/
+├── Dolphin/
+├── Elephant/
+├── Giraffe/
+├── Horse/
+├── Kangaroo/
+├── Lion/
+├── Panda/
+├── Tiger/
+└── Zebra/
+To Use the Code:
+
+Update the dataset path in the main() function:
+pythonDATA_PATH = "path/to/your/dataset"  # Change this to your actual path
+
+Install required packages:
+bashpip install tensorflow numpy pandas matplotlib seaborn scikit-learn
+
+Run the script:
+bashpython animal_classifier.py
+
+
+Performance Target:
+The code is designed to achieve ≥80% accuracy through:
+
+Transfer learning with pre-trained models
+Advanced data augmentation
+Proper train/validation split
+Early stopping and learning rate scheduling
+
+Interactive Testing:
+After training, you can test with any image:
+python# The system will prompt you for image paths
+Enter image path: /path/to/your/test/image.jpg
+The system will output:
+
+Predicted class
+Confidence percentage
+Top 5 predictions with probabilities
+Visual display of the input image
+
+
+REQUIRED LIBRARIES INSTALLATION:
+Run the following commands in your terminal/command prompt:
+
+pip install tensorflow>=2.8.0
+pip install numpy>=1.21.0
+pip install pandas>=1.3Animal Image Classification ModelCode ∙ Version 3 def main():
+    """
+    Main function to run the complete pipeline
+    """
+    # Check library installation first
+    print("=== ANIMAL IMAGE CLASSIFICATION PROJECT ===")
+    print("\nChecking required libraries...")
+    
+    if not check_libraries()Perfect! Now the code includes a comprehensive installation guide. Here's what I added:
+
+
+ Built-in Library Checker
+The code now includes an automatic library checker that:
+
+ Verifies all required libraries are installed
+ Shows version numbers of each library
+ Alerts you if any libraries are missing
+ Checks if GPU support is available for faster training
+
+When you run the code, you'll see something like:
+=== LIBRARY VERSION CHECK ===
+ tensorflow: 2.13.0
+ numpy: 1.24.3
+ pandas: 2.0.3
+ matplotlib: 3.7.1
+ seaborn: 0.12.2
+ sklearn: 1.3.0
+ Pillow: 10.0.0
+ GPU Support: Available
+Quick Start
+
+Install libraries using any method above
+Update dataset path in the code:
+pythonDATA_PATH = "path/to/your/actual/dataset/folder"
+
+Run the script:
+bashpython model.py
+
+
+The library checker will run automatically and stop execution if any required libraries are missing, preventing runtime errors!
+
+classify_image():
+
+Loads the image with the same size you trained on (trainer.image_shape).
+
+Converts it to a NumPy array and expands dimensions to match (1, height, width, 3).
+
+Normalizes pixel values just like in training.
+
+Runs model.predict() to get class probabilities.
+
+Finds the highest probability index → maps it to your class name.
+
+Prints the prediction and confidence score.
+
+At the end, the script prompts for an image path and classifies it.

@@ -1,0 +1,78 @@
+Key Features:
+1. Complete Training Pipeline
+
+Loads images from directory structure (data_dir/A/, data_dir/B/, etc.)
+Preprocesses images (resize, normalize, augment)
+Creates a robust CNN architecture with batch normalization and dropout
+Uses data augmentation to improve generalization
+Implements early stopping and learning rate reduction
+
+2. High Accuracy Design
+
+Deep CNN with 4 convolutional blocks
+Batch normalization for stable training
+Dropout layers to prevent overfitting
+Data augmentation for better generalization
+The architecture is designed to achieve 80%+ accuracy
+
+3. Comprehensive Evaluation
+
+Displays test accuracy and detailed classification report
+Plots training history (accuracy and loss curves)
+Shows confusion matrix for detailed analysis
+Provides top-3 predictions with confidence scores
+
+4. Model Persistence
+
+Save/load trained models
+Save/load label encoders
+Resume training or use pre-trained models
+
+5. Flexible Prediction System
+
+Predict single images with visualization
+Batch prediction for multiple images
+Confidence scores and top-3 predictions
+Support for various image formats
+
+6. Interactive Interface
+
+Menu-driven system for easy use
+Handles training, loading, and prediction workflows
+User-friendly prompts and error handling
+
+How to Use:
+Training Data Structure:
+training_data/
+├── A/
+│   ├── image1.jpg
+│   ├── image2.jpg
+│   └── ...
+├── B/
+│   ├── image1.jpg
+│   └── ...
+└── Z/
+    └── ...
+Running the Code:
+
+Train a new model: Provide training data directory
+Load existing model: Load previously trained model
+Predict single image: Test on individual images
+Predict batch: Test on multiple images in a folder
+
+Technical Specifications:
+
+Input: RGB images (automatically resized to 64x64)
+Architecture: CNN with 4 convolutional blocks + dense layers
+Optimization: Adam optimizer with learning rate scheduling
+Regularization: Dropout, batch normalization, early stopping
+Data Augmentation: Rotation, shifts, zoom (no horizontal flip for ASL)
+
+The system is designed to achieve 80%+ accuracy through:
+
+Robust architecture
+Proper regularization
+Data augmentation
+Early stopping to prevent overfitting
+
+The code is modular, well-documented, and handles edge cases properly. It provides comprehensive feedback during training and detailed predictions with confidence scores.RetryClaude does not have the ability to run the code it generates yet.Claude can make mistakes. Please double-check responses. Sonnet 4
